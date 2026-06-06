@@ -1,0 +1,42 @@
+{
+  "name": "reviewing-my-paper",
+  "version": "1.0.1",
+  "description": "A multi-lens academic paper review workflow that uses academic-research-suite when available and outputs an annotated PDF with findings.",
+  "author": {
+    "name": "Peng Yizhou",
+    "email": "zhouhui6351233@gmail.com",
+    "url": "https://github.com/pengyizhou"
+  },
+  "homepage": "https://github.com/charlieliu331/review-my-paper-codex",
+  "repository": "https://github.com/charlieliu331/review-my-paper-codex",
+  "license": "MIT",
+  "keywords": [
+    "academic",
+    "paper-review",
+    "peer-review",
+    "pdf-annotation",
+    "citations",
+    "proofreading"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Reviewing My Paper",
+    "shortDescription": "Review your academic paper PDF and get an annotated review PDF.",
+    "longDescription": "Run a multi-perspective review over your own manuscript and produce an annotated PDF with color-coded findings and a short revision summary.",
+    "developerName": "OpenAI Community",
+    "category": "Research",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Interactive"
+    ],
+    "websiteURL": "https://github.com/charlieliu331/review-my-paper-codex",
+    "privacyPolicyURL": "https://openai.com/policies/privacy-policy/",
+    "termsOfServiceURL": "https://openai.com/policies/terms-of-use/",
+    "brandColor": "#1D4ED8",
+    "defaultPrompt": [
+      "reviewing-my-paper:reviewing-my-paper for /path/to/paper.pdf",
+      "review my paper /path/to/paper.pdf"
+    ]
+  }
+}
