@@ -1,7 +1,7 @@
 {
   "name": "reviewing-my-paper",
-  "version": "1.0.1",
-  "description": "A multi-lens academic paper review workflow that uses academic-research-suite when available and outputs an annotated PDF with findings.",
+  "version": "1.2.0",
+  "description": "Multi-lens review of your own academic paper (peer review + citation-hallucination check + argument flow + English language & terminology precision + figure/table review + copy-edit) delivered as an annotated PDF.",
   "author": {
     "name": "Peng Yizhou",
     "email": "zhouhui6351233@gmail.com",
@@ -16,13 +16,17 @@
     "peer-review",
     "pdf-annotation",
     "citations",
-    "proofreading"
+    "proofreading",
+    "academic-english",
+    "terminology",
+    "wording",
+    "figure-review"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Reviewing My Paper",
     "shortDescription": "Review your academic paper PDF and get an annotated review PDF.",
-    "longDescription": "Run a multi-perspective review over your own manuscript and produce an annotated PDF with color-coded findings and a short revision summary.",
+    "longDescription": "Run a multi-perspective review over your own manuscript, including citation integrity, argument flow, language precision, figure/table consistency, and copy-editing, then produce an annotated PDF with color-coded findings and a short revision summary.",
     "developerName": "OpenAI Community",
     "category": "Research",
     "capabilities": [

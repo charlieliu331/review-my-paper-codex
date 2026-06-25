@@ -5,7 +5,8 @@ Codex marketplace wrapper for `reviewing-my-paper`, adapted from
 
 The plugin reviews the user's own academic manuscript PDF, uses
 `$academic-research-suite` for the structured reviewer-panel workflow when
-available, and produces an annotated PDF with color-coded review findings.
+available, renders figures/pages for visual figure-table review, and produces
+an annotated PDF with color-coded review findings.
 
 ## Contents
 
@@ -19,6 +20,7 @@ available, and produces an annotated PDF with color-coded review findings.
 - Codex CLI/Desktop with plugin support.
 - Python 3.
 - `$academic-research-suite` for the full reviewer-panel workflow.
+- PyMuPDF for text extraction, page rendering, and PDF annotation.
 
 Install the Codex-native Academic Research Suite skill:
 
@@ -51,5 +53,9 @@ reviewing-my-paper:reviewing-my-paper for /path/to/paper.pdf
 
 ## Notes
 
-This repository is a Codex adaptation. The original Claude plugin is MIT
-licensed and authored by Peng Yizhou.
+This repository is a Codex adaptation of upstream `reviewing-my-paper` v1.2.0.
+The original Claude plugin is MIT licensed and authored by Peng Yizhou.
+
+The v1.2 workflow includes Figure & Table Review. A correct run must render and
+inspect figures/pages; do not replace this with a smoke test or text-only
+approximation.

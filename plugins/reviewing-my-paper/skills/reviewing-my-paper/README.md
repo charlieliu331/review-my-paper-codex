@@ -12,15 +12,19 @@ Multi-lens review of your **own** academic paper → annotated PDF.
 
 ## What it does
 
-Five review lenses + adversarial self-verification, delivered as a color-coded annotated PDF:
+Seven review lenses + adversarial self-verification, delivered as a color-coded annotated PDF:
 
 | Lens | Purpose |
 |------|---------|
 | Peer review | EIC + methodology/domain/perspective reviewers + Devil's Advocate via `$academic-research-suite` reviewer routing |
 | Citation check | every reference web-verified; VERIFIED / SUSPECT / NOT_FOUND |
 | Argument flow | motivation → method → claim chain, overclaims |
-| English discourse flow | CARS moves, summary→specification, topic sentences, section openers |
+| English discourse and terminology | CARS moves, topic sentences, cohesion, undefined jargon, term drift, replacement wording |
+| Figure and table review | render figures/pages to PNG; check mismatch, claim justification, design/readability, and protocol-compatible baselines |
 | Copy-edit | genuine grammar/prose errors (ignores extraction artifacts) |
+
+The v1.2 workflow requires actual visual inspection of rendered figures/pages.
+Do not replace Lens 6 with a smoke test or text-only approximation.
 
 ## Usage
 
